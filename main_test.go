@@ -20,7 +20,7 @@ func TestCountWords(t *testing.T) {
 
 // TestCountLines tests the count function set to count lines
 func TestCountLines(t *testing.T) {
-	b := bytes. NewBufferString("word1 word2 word3\nline2\nline3 word1")
+	b := bytes.NewBufferString("word1 word2 word3\nline2\nline3 word1")
 
 	exp := 3
 
